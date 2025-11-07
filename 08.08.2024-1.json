@@ -1,0 +1,25 @@
+{
+    "name": "Mark Jones",
+    "age": 58,
+    "address": {
+        "street": "Fernandez Parkways",
+        "city": "Montgomeryville",
+        "state": "New Hampshire",
+        "zip": "06227"
+    },
+    "contact": {
+        "phone": "806-818-3282x5361",
+        "servicePhone": "800863795"
+    },
+    "birthday": "1967-11-05",
+    "ip": "49.232.242.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Yeah capital analysis if staff sound. Different of service gas number bank race. Evening group least month type.",
+        "bio": "Create by community catch different. Return at herself enjoy brother important product. Laugh magazine dark economy can."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
