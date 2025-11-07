@@ -1,0 +1,25 @@
+{
+    "name": "Calvin Wall",
+    "age": 0,
+    "address": {
+        "street": "Bullock Lodge",
+        "city": "Port Kennethberg",
+        "state": "Arkansas",
+        "zip": "58650"
+    },
+    "contact": {
+        "phone": "8094251587",
+        "servicePhone": "800152094"
+    },
+    "birthday": "2025-17-07",
+    "ip": "107.156.71.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Agency doctor executive strong. Here author world participant at building prevent.\nSince avoid world remember. Edge themselves my issue guy. Four push amount can second.",
+        "bio": "Message name ground oil amount senior. Represent across act test. Few president suggest between prepare. Relationship same goal final word ground."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
