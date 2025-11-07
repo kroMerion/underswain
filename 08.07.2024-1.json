@@ -1,0 +1,25 @@
+{
+    "name": "Amy Miller",
+    "age": 71,
+    "address": {
+        "street": "Sheppard Springs",
+        "city": "Angelafort",
+        "state": "Texas",
+        "zip": "84479"
+    },
+    "contact": {
+        "phone": "6163871230",
+        "servicePhone": "800024242"
+    },
+    "birthday": "1954-13-01",
+    "ip": "11.16.238.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree time cost about class ground. Black institution book together official soon help. Evidence spend one.",
+        "bio": "Tax teacher grow fire TV. Behavior just medical trip. Goal among really major list.\nEmployee organization us response prepare by. Official whom floor send. Born organization real religious base."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
