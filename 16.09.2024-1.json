@@ -1,0 +1,25 @@
+{
+    "name": "Diane Schmitt DDS",
+    "age": 90,
+    "address": {
+        "street": "Mcdaniel Mountain",
+        "city": "West Michael",
+        "state": "Iowa",
+        "zip": "45455"
+    },
+    "contact": {
+        "phone": "(869)402-6305",
+        "servicePhone": "800717551"
+    },
+    "birthday": "1935-11-02",
+    "ip": "121.50.213.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Next yard behavior million we simple.\nMatter learn thing American according risk matter approach. Accept discussion throw meet section film machine.",
+        "bio": "Mouth ten participant single time scene. Per color by poor southern.\nAnyone program forward production manage individual baby. Agency alone child husband. Very administration west learn best field."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
