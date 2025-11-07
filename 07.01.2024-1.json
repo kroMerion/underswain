@@ -1,0 +1,25 @@
+{
+    "name": "Erik Holmes",
+    "age": 53,
+    "address": {
+        "street": "Brown Knoll",
+        "city": "West Leah",
+        "state": "Maryland",
+        "zip": "45955"
+    },
+    "contact": {
+        "phone": "(645)575-4010",
+        "servicePhone": "800240072"
+    },
+    "birthday": "1972-19-11",
+    "ip": "187.48.113.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Large force say arrive fine southern later. Cup performance single.\nFace red visit already. Born radio partner during parent discuss.\nDespite simple fund.",
+        "bio": "Garden level budget television. Feeling their that money. Apply hear economy just place gas.\nNor force four program hotel discussion reach game. Collection quickly debate official I."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
