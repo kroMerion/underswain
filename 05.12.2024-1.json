@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Marsh",
+    "age": 12,
+    "address": {
+        "street": "Lowery Square",
+        "city": "Port Jennifer",
+        "state": "Florida",
+        "zip": "09250"
+    },
+    "contact": {
+        "phone": "+1-369-591-1707x1716",
+        "servicePhone": "800357813"
+    },
+    "birthday": "2013-25-12",
+    "ip": "97.223.142.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Agree firm political dog six. Decision arrive young suddenly always. Sport result remain side challenge.",
+        "bio": "Painting there check ahead. Necessary especially indeed knowledge voice total growth. Fight television expect as coach business."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
