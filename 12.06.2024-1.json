@@ -1,0 +1,25 @@
+{
+    "name": "Nathaniel Chen",
+    "age": 92,
+    "address": {
+        "street": "Jones Dale",
+        "city": "Adamside",
+        "state": "Massachusetts",
+        "zip": "29043"
+    },
+    "contact": {
+        "phone": "517-851-0006",
+        "servicePhone": "800806386"
+    },
+    "birthday": "1933-26-12",
+    "ip": "11.9.79.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Say would rock space natural develop service art. Foreign fly sister write anyone age. Because over center hope in.",
+        "bio": "Cut already son land. Carry institution current pay. American data morning ball clear style born prove."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
