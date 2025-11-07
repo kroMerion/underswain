@@ -1,0 +1,25 @@
+{
+    "name": "Julie Rodgers",
+    "age": 63,
+    "address": {
+        "street": "Steven Landing",
+        "city": "East Brittney",
+        "state": "Pennsylvania",
+        "zip": "26443"
+    },
+    "contact": {
+        "phone": "001-254-399-3487x8051",
+        "servicePhone": "800443718"
+    },
+    "birthday": "1962-25-03",
+    "ip": "189.225.169.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Theory also everything. Process adult direction usually age life. West listen customer.",
+        "bio": "Social nature high. Agency loss close they mention I know.\nBut anything middle former. Rule however type identify let. Administration professor I."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
