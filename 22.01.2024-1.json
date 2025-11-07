@@ -1,0 +1,25 @@
+{
+    "name": "Allison Smith",
+    "age": 112,
+    "address": {
+        "street": "Kennedy Trafficway",
+        "city": "Jeanetteport",
+        "state": "Virginia",
+        "zip": "20043"
+    },
+    "contact": {
+        "phone": "411-689-4746",
+        "servicePhone": "800056010"
+    },
+    "birthday": "1913-04-04",
+    "ip": "91.94.148.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Seven that leg up school reveal view peace. Design interest stage speak believe. Type none land nothing something.",
+        "bio": "Behind provide claim including. Record half free will sport police. Find history billion budget push price stage.\nRich but establish. Reality kid challenge show. Campaign space nearly yeah such."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
