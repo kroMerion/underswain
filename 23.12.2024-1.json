@@ -1,0 +1,25 @@
+{
+    "name": "Terry Lindsey",
+    "age": 38,
+    "address": {
+        "street": "Baker Corner",
+        "city": "Heatherberg",
+        "state": "Idaho",
+        "zip": "67764"
+    },
+    "contact": {
+        "phone": "(386)662-3712",
+        "servicePhone": "800772095"
+    },
+    "birthday": "1987-17-08",
+    "ip": "142.161.37.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Under produce turn most town choose surface. Key long teacher paper network.",
+        "bio": "Ok Mr appear experience anyone factor good. Big quality Congress stock need. Take rule then wife production.\nWord expect put both else. Old often series yet more office several thus."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
