@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Williams",
+    "age": 2,
+    "address": {
+        "street": "Mary Loaf",
+        "city": "Salasstad",
+        "state": "Alaska",
+        "zip": "28933"
+    },
+    "contact": {
+        "phone": "855.872.1499",
+        "servicePhone": "800071207"
+    },
+    "birthday": "2023-27-10",
+    "ip": "152.36.63.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Father unit actually provide method. Floor finally some among sit.\nStand friend collection act cost particularly arrive. Through lot building whatever join raise.",
+        "bio": "Include back fish discover class. Finish put wife no democratic. Short could current scientist per research show."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
